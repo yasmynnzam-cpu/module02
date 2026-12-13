@@ -1,0 +1,54 @@
+PROGRAMME
+Day 1 — Saturday
+- Depart Light City spaceport at 8:00 am aboard the *Deep Blue* regular spaceship (6-hour journey), arriving on Santraginus V at 2:00 pm.
+- Check in at Seaside Guesthouse (family room, breakfast included) and have daytime/evening meals.
+- Spend the afternoon at Pink sand beach (free; lifeguards on duty 10:00 am to 6:00 pm), enjoying mild 24 °C daytime and 18 °C evening weather.
+
+Day 2 — Sunday
+- Breakfast at Seaside Guesthouse, followed by daytime and evening meals.
+- Visit the Towel Museum (open every day).
+- Spend time at Pink sand beach (lifeguards from 10:00 am to 6:00 pm). (Boat trip to meet the singing fish is not scheduled on Sundays.)
+
+Day 3 — Monday
+- Breakfast at Seaside Guesthouse, followed by daytime and evening meals.
+- Take the boat trip to meet the singing fish (operates on Mondays; no fishing).
+- Relax at Pink sand beach (lifeguards from 10:00 am to 6:00 pm).
+
+Day 4 — Tuesday
+- Breakfast at Seaside Guesthouse, followed by daytime and evening meals.
+- Enjoy a free day at Pink sand beach (lifeguards from 10:00 am to 6:00 pm). (*Giant Shrimps* water park is closed on Tuesdays.)
+
+Day 5 — Wednesday
+- Breakfast at Seaside Guesthouse, plus daytime and evening meals (arrival and departure days count as full days for meals).
+- Spend a relaxed morning/early afternoon near the beach/guesthouse, then depart Santraginus V at 4:00 pm on the *Deep Blue* regular spaceship for the return to Light City.
+
+BUDGET
+| Item | Calculation | Amount (€) |
+|---|---|---|
+| Transport | (2 × €180 adult return) + (2 × €90 child return) via *Deep Blue* regular spaceship | €540 |
+| Accommodation | 4 nights (Saturday–Tuesday nights) × €120 family room at Seaside Guesthouse | €480 |
+| Meals | 5 full days × ((2 adults × €25) + (2 children × €15)); breakfast included at hotel | €400 |
+| Activities | Towel Museum: (2 × €10) + (2 × €0); Boat trip: (2 × €15) + (2 × €8); Pink sand beach: €0 | €66 |
+| Total | €540 + €480 + €400 + €66 | €1,486 |
+
+CHECKS
+- **Party & ages:** 2 adults + 2 children (ages 9 and 6, both under 12 and under 10).
+- **Dates & nights:** 5 days from Saturday to Wednesday (4 nights: Saturday, Sunday, Monday, Tuesday), leaving in about two weeks (late December).
+- **Budget cap:** €1,486 total is within the €1,500 maximum.
+- **Accommodation eligibility:** The Big Fish Hotel is excluded because children aged 9 and 6 do not meet the "over 12 only" rule; Wave Campsite is excluded because it is closed for works for 2 months. Seaside Guesthouse welcomes families and includes breakfast.
+- **Activity rules & closures:** Boat trip to meet the singing fish is scheduled on Monday rather than Sunday (closed Sundays); *Giant Shrimps* water park is avoided on Tuesday (closed Tuesdays); Discovery dive is skipped because it requires age 10+; Pink sand beach is free with lifeguards from 10:00 am to 6:00 pm; fishing is avoided as Santraginus fish are protected.
+- **Meal counting rule:** All 5 days (Saturday through Wednesday) are counted as full meal days, with no €8/person/day breakfast surcharge since Seaside Guesthouse includes breakfast.
+
+---
+
+### Notes on Decisions & Calculations
+
+- **Transport choice:** Choosing the *Deep Blue* regular spaceship (€540 total) instead of the *Marlin* express shuttle (€960 total) saves **€420**, keeping the trip comfortably under the €1,500 limit while still giving a full 5-day stay (arriving Saturday at 2:00 pm and departing Wednesday at 4:00 pm).
+  - *Calculation:* `(2 × €180) + (2 × €90) = €360 + €180 = €540`.
+- **Accommodation choice:** Seaside Guesthouse is the only eligible open option that accepts children under 12. Four nights (Sat, Sun, Mon, Tue) cost **€480**, and breakfast is included—avoiding an extra `4 × 5 × €8 = €160` (or `4 × 4 × €8 = €128`) breakfast cost.
+  - *Calculation:* `4 nights × €120 = €480`.
+- **Meals calculation:** With 5 full days (Saturday arrival through Wednesday departure) and breakfast already included at Seaside Guesthouse, only non-breakfast meals apply: `€25 × 2 adults = €50/day` and `€15 × 2 children = €30/day`, totaling `€80/day`.
+  - *Calculation:* `5 days × (€50 + €30) = 5 × €80 = €400`.
+- **Activities selection:** After €1,420 for transport, accommodation, and meals, **€80** remained in the €1,500 cap. Selecting the Towel Museum (`2 × €10 + 2 × €0 = €20`), the singing fish boat trip on Monday (`2 × €15 + 2 × €8 = €46`), and Pink sand beach (`€0`) costs **€66**, leaving a **€14** buffer under the €1,500 ceiling. (Adding *Giant Shrimps* water park at €64 would have brought activities to €130 and total spend to €1,550, exceeding the budget.)
+
+```

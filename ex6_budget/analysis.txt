@@ -1,0 +1,43 @@
+1. SPENDING BY CATEGORY
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|-----------|--------------|--------------|------------|-------|
+| Housing | 2,205.40 | 2,212.10 | 2,253.50 | 6,671.00 |
+| Food | 756.95 | 847.60 | 760.60 | 2,365.15 |
+| Transport | 164.40 | 208.80 | 164.40 | 537.60 |
+| Subscriptions | 165.97 | 165.97 | 198.96 | 530.90 |
+| Leisure | 46.00 | 342.90 | 0.00 | 388.90 |
+| Insurance | 134.00 | 134.00 | 134.00 | 402.00 |
+| Kids & Health | 23.80 | 0.00 | 103.00 | 126.80 |
+| Total | 3,496.52 | 3,911.37 | 3,614.46 | 11,022.35 |
+
+2. ANOMALIES
+| Date | Label | Amount (€) | Problem |
+|------|-------|------------|---------|
+| Every month (days 7 & 8) | `DD VOGON INSURANCE HOME` + `DD TOWEL INSURANCE HOME CONTENTS` | 42.00 + 38.00 (80.00 total) | You are paying for two separate home policies every month (`Vogon Insurance Home` at €42.00 and `Towel Insurance Home Contents` at €38.00), likely overlapping coverage. |
+| 3 months ago, day 12 & 2 months ago, day 12 | DD STREAMGALAXY | 12.99 | Billed twice on the same day (€12.99 each time) in both months, and then a second charge of €15.99 appeared on day 12 last month alongside €12.99. |
+| 2 months ago, day 14 | CARD HYPERION SUPERMARKET | 132.40 | Identical €132.40 supermarket charge appears twice on the exact same day, suggesting a possible duplicate card swipe or double posting. |
+| 2 months ago, day 27 | CARD FUEL ORBITAL STATION 7 | 112.80 | Noticeable fuel spike compared to €68.40 on day 27 in both 3 months ago and last month (+€44.40 higher). |
+| 2 months ago, day 3 | CARD LITTLE VOGONS HOLIDAY CLUB | 240.00 | Large one-off leisure/holiday charge (alongside €64.00 at Giant Shrimps Water Park on day 17) that pushed 2 months ago leisure spending to €342.90. |
+
+3. SAVINGS
+| Saving | Calculation | Gain over a year (€) |
+|--------|-------------|----------------------|
+| Cancel Light City fitness club membership (`DD ZAPHOD FITNESS CLUB LIGHT CITY`) after moving | €45.00 × 12 months | 540.00 |
+| Stop duplicate `DD STREAMGALAXY` billing (€12.99 extra/month) | €12.99 × 12 months | 155.88 |
+| Trim dining out & leisure spikes (e.g., cutting €60/month in restaurants/leisure) | €60.00 × 12 months | 720.00 |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item | Monthly amount (€) | Comment |
+|------|--------------------|---------|
+| Rent | 1,650 | New rent including charges (down from €2,050 rent + parking + electricity/moving items in Light City) |
+| Food | 785 | Close to your 3-month average (~€788/month) across groceries, school canteen, and dining |
+| Transport | 175 | Keeping baseline fuel & travel near your typical ~€164–€209/month range |
+| Subscriptions | 95 | Retaining core family/streaming/telecom essentials while dropping Light City-only gym & duplicate charges |
+| Insurance | 134 | Matches your steady 3-month insurance total (€42 home + €38 home contents + €54 spacecar) |
+| Kids & Health | 45 | Roughly aligns with your 3-month average (~€43/month) for kids' supplies and pharmacy |
+| Leisure & Buffer | 120 | Modest room for family outings and unexpected moving/settling-in costs |
+| Total | 3,004 | Estimated monthly spending on Magrathea (well below your €6,000/month salary inflows) |
+
+
+
+
